@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: hopeful-isha-59724296a3-srv
+spec:
+  selector:
+    app: hopeful-isha-59724296a3
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
